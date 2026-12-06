@@ -1,0 +1,1 @@
+import{ensureCss as o}from"./chunk-4ABQPUPB.js";function r(r=globalThis.document){return o(new URL("./workbench.css",import.meta.url),{id:"workbench",layer:"tool",doc:r})}export{r as ensureWorkbenchCss};

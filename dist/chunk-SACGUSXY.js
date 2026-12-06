@@ -1,0 +1,1 @@
+import{ensureWorkbenchCss as o}from"./chunk-NFSPA2YG.js";import{ensureCss as r}from"./chunk-4ABQPUPB.js";function t(t=globalThis.document){return o(t),r(new URL("./forge.css",import.meta.url),{id:"forge",layer:"tool",doc:t})}export{t as ensureCharForgeCss};
