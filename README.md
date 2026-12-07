@@ -14,7 +14,7 @@
 全面对齐 NovelAI V4.5 / V5 协议，原生提供品牌深浅色域与跟随酒馆自适应双体验。
 
 <p>
-  <strong>v1.5.2</strong> ·
+  <strong>v1.5.3</strong> ·
   <a href="#v15-近期更新亮点">更新亮点</a> ·
   <a href="#核心功能">核心功能</a> ·
   <a href="#安装迁移与更新">安装与迁移</a> ·
@@ -130,7 +130,7 @@
 
 ### 方式二：手动下载发布包安装
 
-1. 前往 [GitHub Releases](https://github.com/TTWParty/rongbuqiu/releases/latest) 下载最新 `rongbuqiu-1.5.2.zip`。
+1. 前往 [GitHub Releases](https://github.com/TTWParty/rongbuqiu/releases/latest) 下载最新 `rongbuqiu-1.5.3.zip`。
 2. 解压到 SillyTavern 的 `data/<你的用户名>/extensions/` 目录，确保目录层级如下：
    ```text
    extensions/rongbuqiu/

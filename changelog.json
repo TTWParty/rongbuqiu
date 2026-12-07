@@ -1,6 +1,17 @@
 {
-  "version": "1.5.2",
+  "version": "1.5.3",
   "entries": [
+    {
+      "version": "1.5.3",
+      "date": "2026-12-07",
+      "title": "修复桌面端右键菜单偏移到左下角的问题",
+      "items": [
+        {
+          "kind": "fix",
+          "text": "补回 desktop-inline.css 中 .rbq-ctx-menu 的基础 position: fixed 与 z-index 定位规则，修复桌面端右键「分析插图 / 卡片菜单」坐标失效被压到屏幕左下角的问题"
+        }
+      ]
+    },
     {
       "version": "1.5.2",
       "date": "2026-12-07",
