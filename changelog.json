@@ -1,6 +1,29 @@
 {
-  "version": "1.5.0",
+  "version": "1.5.1",
   "entries": [
+    {
+      "version": "1.5.1",
+      "date": "2026-12-07",
+      "title": "同源前端卡 iframe 穿透插卡、跨节点标签隐藏与 TT 酒馆虚拟化适配",
+      "items": [
+        {
+          "kind": "feat",
+          "text": "同源前端卡 iframe 穿透插卡（酒馆助手 .TH-render / 小白X .xiaobaix-iframe-wrapper）：AI 分镜与标签模式均直接插回信纸/前端卡内对应段落、自动隐藏原始生图标签，并智能适配浅色信纸对比度"
+        },
+        {
+          "kind": "feat",
+          "text": "真隔离沙盒 iframe（不含 allow-same-origin 或跨域）安全降级至底部卡组，自动附加温和说明与每张卡对应的剧情锚点摘要"
+        },
+        {
+          "kind": "fix",
+          "text": "重写标签清除与打点引擎：支持跨 <br> / <p> / <em> 多节点、多行换行与 Markdown 智能弯引号（如 ’），彻底修复「生图格式留在上面、图片掉到底下」"
+        },
+        {
+          "kind": "fix",
+          "text": "修复 TT 酒馆（TauriTavern）ChatSurface 异步提交与聊天虚拟化重挂导致的插卡丢失，并支持 white-space: pre-wrap 单容器纯换行分段插卡"
+        }
+      ]
+    },
     {
       "version": "1.5.0",
       "date": "2026-12-07",

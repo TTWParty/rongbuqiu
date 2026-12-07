@@ -14,8 +14,8 @@
 全面对齐 NovelAI V4.5 / V5 协议，原生提供品牌深浅色域与跟随酒馆自适应双体验。
 
 <p>
-  <strong>v1.5.0</strong> ·
-  <a href="#v150-更新亮点">更新亮点</a> ·
+  <strong>v1.5.1</strong> ·
+  <a href="#v15-近期更新亮点">更新亮点</a> ·
   <a href="#核心功能">核心功能</a> ·
   <a href="#安装迁移与更新">安装与迁移</a> ·
   <a href="#交流与反馈">QQ 交流群：975575164</a> ·
@@ -45,10 +45,12 @@
 
 ---
 
-## v1.5.0 更新亮点
+## v1.5 近期更新亮点
 
 > [!TIP]
 > **内置「更新公告」正式上线**：以后发现新版本时，可直接在更新横幅点击 **「更新了什么」** 预先查看改动；升级完成后首次打开面板也会弹出温和提示。平时可在 **设置 › 通用 › 版本与更新**、底部版本号或桌面命令面板（`Ctrl+Shift+K`）随时查阅完整日志（[changelog.json](./changelog.json)）。
+
+- **前端卡 `iframe` 穿透与 TT 酒馆深度适配（v1.5.1）**：懒加载同源 `iframe` 桥接，自动穿透 **酒馆助手（`.TH-render`）/ 小白X（`.xiaobaix-iframe-wrapper`）** 前端美化卡精准插图并隐藏原始生图标签（浅色信纸自动切高对比浅色卡片）；支持跨节点/换行/弯引号标签清理、`white-space: pre-wrap` 纯换行分段、TT 酒馆异步提交与虚拟滚动重挂，并对真隔离沙盒 `iframe` 提供底部剧情摘要降级提示。
 
 - **RBQ · 绒布球品牌视觉焕新**：落地 **Fluff Lab** 官方视觉体系（深林墨绿 `#0D1B17`、瓷薄荷白 `#F3F6F4`、活力柿橙 `#FF5A36`、奶油柠黄 `#FFD23F`），外观支持 **`跟随酒馆 | 品牌深色 | 品牌浅色`** 三档切换，兼顾官方品牌质感与酒馆自定义主题融合。
 - **全入口双形态官方标志**：悬浮球、手机快捷面板与聊天状态条采用「灵动陪伴态」，桌面工作室、控制台、新手向导与酒馆菜单采用「正式盘绒 Q」，同步修复向导浅色顶栏图标对比度问题。
@@ -128,7 +130,7 @@
 
 ### 方式二：手动下载发布包安装
 
-1. 前往 [GitHub Releases](https://github.com/TTWParty/rongbuqiu/releases/latest) 下载 `rongbuqiu-1.5.0.zip`。
+1. 前往 [GitHub Releases](https://github.com/TTWParty/rongbuqiu/releases/latest) 下载最新 `rongbuqiu-1.5.1.zip`。
 2. 解压到 SillyTavern 的 `data/<你的用户名>/extensions/` 目录，确保目录层级如下：
    ```text
    extensions/rongbuqiu/
