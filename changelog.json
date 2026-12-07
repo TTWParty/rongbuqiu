@@ -1,6 +1,25 @@
 {
-  "version": "1.5.1",
+  "version": "1.5.2",
   "entries": [
+    {
+      "version": "1.5.2",
+      "date": "2026-12-07",
+      "title": "彻底修复酒馆助手 / 小白X 隐藏源码块劫持前端卡插图的问题",
+      "items": [
+        {
+          "kind": "fix",
+          "text": "修复酒馆助手（.TH-render）与小白X（.xiaobaix-iframe-wrapper）在 iframe 旁保留的隐藏源码 <pre> 块会抢先命中标签与分镜锚点、导致卡片无法进入同源 iframe 而全堆在最底下的根因"
+        },
+        {
+          "kind": "fix",
+          "text": "增强 iframe 桥接：支持递归穿透多层嵌套同源 iframe、兼容同级容器与预加载完成的跨域 iframe 落定，并为未自带 ResizeObserver 的前端卡自动撑开像素高度防裁切"
+        },
+        {
+          "kind": "improve",
+          "text": "标签模式与分镜模式统一接入「设置 › 通用 › 诊断 › 卡片插回正文」，并补充 iframe 探测状态方便一键排障"
+        }
+      ]
+    },
     {
       "version": "1.5.1",
       "date": "2026-12-07",
