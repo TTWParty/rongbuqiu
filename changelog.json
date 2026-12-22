@@ -1,6 +1,21 @@
 {
-  "version": "1.8.0",
+  "version": "1.8.1",
   "entries": [
+    {
+      "version": "1.8.1",
+      "date": "2026-12-23",
+      "title": "实景语音自定义接口兼容修复与残缺音频缓存自动自愈",
+      "items": [
+        {
+          "kind": "fix",
+          "text": "修复「自定义接口」模式下填写包含 `/ai/generate-image`、`/ai/generate-image-stream`、`/v1/audio/speech` 或 `/v1` 后缀地址时，实景语音目录与合成请求拼接出重复路径触发 HTTP 404 的问题"
+        },
+        {
+          "kind": "fix",
+          "text": "新增本机 IndexedDB 语音缓存完整性校验与残缺音频无感自愈：自动识别并跳过异常截断的极短残片或长句腰斩缓存，点播时自动重拉完整音频并覆盖修复"
+        }
+      ]
+    },
     {
       "version": "1.8.0",
       "date": "2026-12-22",
