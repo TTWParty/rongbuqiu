@@ -1,6 +1,29 @@
 {
-  "version": "1.8.5",
+  "version": "1.8.6",
   "entries": [
+    {
+      "version": "1.8.6",
+      "date": "2026-12-26",
+      "title": "AI 解析升级结构化枚举与纯集合编译、清除脆弱关键词补丁并修复多词权重组误删与微调尺度残留",
+      "items": [
+        {
+          "kind": "improve",
+          "text": "插画与漫画分镜全面升级为「AI 解析结构化 Schema 先定级/定交互 + 编译层纯集合代数运算」架构：插画每镜引入前置必填枚举 rating（sfw / sensitive / explicit），漫画单格引入第一人称交互枚举 pov_interaction（none / gaze / viewer_hand / subject_reach / kiss），双人紧贴坐标读取结构字段 staging，页面分级统一收敛至必填 page.rating"
+        },
+        {
+          "kind": "improve",
+          "text": "暂脱衣物防冲突升级为双向职责解耦：Schema 与 7 套官方规则明确区分衣柜记忆 temp_removed 与画面排除 uc（画内手持/搭放衣物禁入 uc），编译器仅在自动同步 temp_removed 时用零动词表名词词根交集跳过已入画物件（支持 3 字母短词与 scene 道具，排除家具复合词与 *_removed 状态），不再篡改模型显式填写的 uc"
+        },
+        {
+          "kind": "fix",
+          "text": "彻底清除编译层脆弱自由文本短语/动词正则补丁（移除 POV 捧脸短语替换、red ears 全局替换、24 动词表与停用词猜测、COVER_CARRIER_RE 与 isNsfwPage 裸词猜测），杜绝红耳兽娘、害羞捂脸、温泉手遮与赤膊角色等反例误杀"
+        },
+        {
+          "kind": "fix",
+          "text": "修复 4 处深层隐蔽缺陷：修复 filterMangaTags 对 3::halo, wings:: 等多词权重组重复调用去重闭包导致整组被静默删光；修复单张插画从 explicit 微调回 sfw 仍强塞 nsfw 与反打码词、单页漫画微调丢失入画暂脱保护与 pov_interaction 继承；修复关闭工具调用直走 jsonMode 时漏拼动态 Schema 提醒及温泉场景误删 covered nipples 的问题"
+        }
+      ]
+    },
     {
       "version": "1.8.5",
       "date": "2026-12-26",
