@@ -1,6 +1,33 @@
 {
-  "version": "1.8.3",
+  "version": "1.8.4",
   "entries": [
+    {
+      "version": "1.8.4",
+      "date": "2026-12-26",
+      "title": "AI 插画与漫画出图质量深度升级、全彩/1P/NSFW 漫画链路精修及全插件稳定性加固",
+      "items": [
+        {
+          "kind": "improve",
+          "text": "7 套官方插画分镜规则与编译链路全面精调：R 档（rating:sensitive）强制写明可见遮挡载体（如 visible lace bra, bra visible through clothes）并禁用正向 covered nipples，彻底根治湿衣/解扣镜头漏点，同时补齐 R/X 档精准反漏点与反打码负面规范"
+        },
+        {
+          "kind": "fix",
+          "text": "修复多项实机 AI 解析与 NAI V5 编译缺陷：修复 head_out 漏入 short black hair/short sleeves、闭眼镜头残留 almond eyes 导致睁眼、isUpperOnly 误删手部动作、男主动作含 over pantyhose 跨槽串衣、手持/抛掷衣物留在 uc 互搏、半裸脱衣残留 uniform 统称、applyExact 漏设 v4_negative_prompt.use_coords、pov hands 残留 extra arms 及 V5 Medium 无坐标跨槽发长/光环/裤装误杀"
+        },
+        {
+          "kind": "improve",
+          "text": "漫画画风与导演系统深度打磨：重构「全彩剧场漫画」画风配方根除暖光室内偏蓝过曝，柔化「精描同人墨线」压黑与冗余词；补齐第一人称 POV 漫画双向手部消歧与亲吻/眼线规范、NSFW 漫画 uncensored 与前置反打码/反双器官护栏、五步亲密体位装配、常用简体字防乱码及短回合 1 页紧凑节奏"
+        },
+        {
+          "kind": "fix",
+          "text": "修复漫画分镜几何、坐标定位与气泡错位问题：多格有声亲密叠位保持坐标锚定防气泡乱飞；修复 1P 心声飘出画框外与外层括号残留；补齐 shiver/shout 长句自然分泡、coversPage 整角大空白死角拦截、同槽重复标签去重及页首双句号修复"
+        },
+        {
+          "kind": "fix",
+          "text": "全插件巡检稳定性与 Safari 16 兼容性加固：全面消除正则后行断言并加固世界书 ReDoS 防护、多标签页存储串行化、嵌套 iframe/Shadow DOM 卡片同步、桌面/手机弹窗与看图器层级守卫以及工作台/角色工坊资源释放与交互缺陷"
+        }
+      ]
+    },
     {
       "version": "1.8.3",
       "date": "2026-12-24",
