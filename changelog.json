@@ -1,6 +1,29 @@
 {
-  "version": "1.8.4",
+  "version": "1.8.5",
   "entries": [
+    {
+      "version": "1.8.5",
+      "date": "2026-12-26",
+      "title": "修复漫画/微调/语音纯 JSON 兜底失灵、黑白暖光漏色、1P 自摸、跨格气泡串格及 V5 Medium 跨槽漂色",
+      "items": [
+        {
+          "kind": "fix",
+          "text": "修复漫画、单页微调与纯语音模式在工具调用回退纯 JSON 模式时误注插画 segments 提示导致必然 no_spec 失败的严重缺陷（按当前工具 Schema 动态生成对应结构提醒，并兼容代码块围栏与尾逗号抢救）"
+        },
+        {
+          "kind": "fix",
+          "text": "修复 V5 Medium 多人开启坐标时同伴槽内联负向（如 -2::black hair::）跨角色漂白发色的问题，并修复 draping wet blazer 等动作未匹配多词 UC 头名词导致脱下西装被漂白、eyes tightly closed 漏检及 R/X 档与 red ears 确定性护栏缺失（同步补全全部 7 套官方规则示例）"
+        },
+        {
+          "kind": "fix",
+          "text": "修复黑白漫画 warm golden/orange/sunset/cafe light 漏出暖光导致夕阳页染橘、purple almond eyes 误转 grey almond eyes 以及 V5 Medium 12 词内联上限截断 4koma/乱码/防漏蓝护栏的问题"
+        },
+        {
+          "kind": "fix",
+          "text": "新增第一人称 POV 漫画确定性防自摸与视线纠偏（自动拦截 cupping his cheeks / boy's cheeks 并转为 reaching towards viewer + looking at viewer + pov 与防自摸 UC）；修复半幅分格气泡跨中缝串格、招牌文字页边重影与同格三句连泡拆分，补齐 NSFW 显式解剖自动兜底"
+        }
+      ]
+    },
     {
       "version": "1.8.4",
       "date": "2026-12-26",
