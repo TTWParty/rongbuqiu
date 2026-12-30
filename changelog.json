@@ -1,6 +1,34 @@
 {
-  "version": "1.9.0",
+  "version": "1.10.0",
   "entries": [
+    {
+      "version": "1.10.0",
+      "date": "2026-12-30",
+      "milestone": true,
+      "title": "全链路精准参考图（含工作台专业 Tag 6 类参考）、V4.5/V4 氛围转移及桌面状态栏净化",
+      "items": [
+        {
+          "kind": "feat",
+          "text": "NovelAI V5 / V4.5 全链路精准参考图（Precise Reference）：角色库、角色工坊与服装库支持独立绑定未裁切原图（不与头像混用），聊天卡片新增按需「锁脸重画 / 锁脸出图」与可选自动锁脸策略；自由工作台插画/漫画支持逐角色锁脸、V5 服装参考（自动剔除对应槽位冲突服装词）与黑白漫画自动灰度防渗色；V5 Full 完整适配 97 档原生 ~1MP 分桶，V5 Medium 临时升档 V5 Full（23 步）不改全局设置，Inpaint 自动剥离"
+        },
+        {
+          "kind": "feat",
+          "text": "工作台「专业 Tag 直编」模式完整接入精准参考图：支持 V5 全部 6 类参考类型（character / character_mainoutfit / costume / style / character&style / character&style_anyoutfit）与 V4.5 3 类参考类型，支持本地多图上传与从角色/服装库检索导入（上限 6 张），提供逐卡启停、独立强度/保真度滑块、点数预估与缺图检测，且从角色库选人或展开槽位时自动同步新增角色脸部参考"
+        },
+        {
+          "kind": "feat",
+          "text": "新增 NovelAI V4.5 / V4 氛围转移（Vibe Transfer）：手机控制台与桌面工作室画风预设编辑器均内嵌氛围管理面板，支持导入 .naiv4vibe / .naiv4vibebundle、PNG 内嵌 naidata 与普通图片并导出多模型 .naiv4vibe；首次出图自动走 /ai/encode-vibe 懒编码、并发去重并写回本地缓存与预设（不重复扣点），免流账号自动校验 4 张以内已编码规则，与精准参考图自动互斥；出图历史详情与进度条同步展示参考图/氛围摘要与「编码氛围图」状态"
+        },
+        {
+          "kind": "improve",
+          "text": "桌面聊天状态栏操作按钮净化：移除无意义重画上一张的「为最新出图」兜底，改为仅在存在待解析或未出图画面时动态显示「解析最新 / 全部生成 (N) / 画标签图 (N)」，并在收到新回复、切换 swipe、删楼及出图失败时通过总线即时刷新与自动隐藏"
+        },
+        {
+          "kind": "fix",
+          "text": "全面巡检与边界加固：修复 nai-diffusion-5-full-medium 模型字符串升档 V5 Full 失败、工作台 V4.5 误显 character_mainoutfit、Tag 槽位丢失 charId 导致改名后服装剥离失效、看图器 Blob URL 泄漏、RBQ 中转 403 基础卡密降级识别与多处并发编码竞态问题"
+        }
+      ]
+    },
     {
       "version": "1.9.0",
       "date": "2026-12-28",
